@@ -272,7 +272,76 @@ body {
     font-variant-numeric: tabular-nums;
 }
 
+/* Net Art page: each site shown live in a browser-style window */
+.site-window {
+    width: calc(100% - 96px);
+    max-width: 1136px;
+    margin: 0 auto 48px;
+    border: 1px solid #222;
+    background-color: white;
+}
+
+.site-window__bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 16px;
+    border-bottom: 1px solid #222;
+    background-color: #FFD0A3;
+}
+
+.site-window__dots {
+    display: flex;
+    gap: 6px;
+}
+
+.site-window__dots span {
+    width: 10px;
+    height: 10px;
+    border: 1px solid #222;
+    border-radius: 50%;
+}
+
+.site-window__address {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.site-window__open {
+    color: black;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.24em;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.site-window__open:hover {
+    text-decoration: underline;
+}
+
+.site-window iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border: 0;
+}
+
 @media (max-width: 700px) {
+    .site-window {
+        width: calc(100% - 40px);
+        margin-bottom: 32px;
+    }
+
+    .site-window iframe {
+        aspect-ratio: 4 / 5;
+    }
+
     .home-images {
         width: calc(100% - 40px);
         margin: 32px auto;
