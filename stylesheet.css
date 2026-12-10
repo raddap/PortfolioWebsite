@@ -306,22 +306,15 @@ body {
     flex: 1;
     min-width: 0;
     overflow: hidden;
+    color: black;
     font-size: 12px;
     letter-spacing: 0.04em;
     text-overflow: ellipsis;
+    text-decoration: none;
     white-space: nowrap;
 }
 
-.site-window__open {
-    color: black;
-    font-size: 12px;
-    font-weight: 600;
-    letter-spacing: 0.24em;
-    text-decoration: none;
-    text-transform: uppercase;
-}
-
-.site-window__open:hover {
+.site-window__address:hover {
     text-decoration: underline;
 }
 
