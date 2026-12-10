@@ -314,6 +314,16 @@ body {
     white-space: nowrap;
 }
 
+a.site-window__address,
+a.site-window__address:link,
+a.site-window__address:visited,
+a.site-window__address:hover,
+a.site-window__address:active,
+a.site-window__address:focus {
+    color: #000;
+    -webkit-text-fill-color: #000;
+}
+
 .site-window__address:hover {
     text-decoration: underline;
 }
